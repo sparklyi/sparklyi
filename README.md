@@ -42,5 +42,5 @@
 ---
 
 <p align="center">
-  <a href="mailto:sparkyi@foxmail.com">sparkyi@foxmail.com</a>
+  <a href="mailto:sparkyi1026@gmail.com">sparkyi1026@gmail.com</a>
 </p>
